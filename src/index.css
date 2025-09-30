@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+body {
+    background-color: #FFFFFF;
+}
+
+ header {   
+    display: flex;           /* Включаем flexbox */
+    justify-content: center; /* Горизонтальное центрирование */
+    align-items: center;     /* Вертикальное центрирование */
+    padding: 20px 0;
+    background-color: #f8f9fa;
+  }
+
+nav ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+a {
+    font-size: 30px;
+    color: black;
+    text-decoration: none;
+}
